@@ -22,7 +22,7 @@ flower==2.0.1
 stripe==9.9.0
 
 # Nylas
-nylas==6.2.1
+nylas==6.3.0
 
 # HTTP client
 httpx==0.27.0
